@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>White Space Analysis — Gef Camisetas Hombre | TERRA TECH</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HERO -->
+  <header id="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-badge">WHITE SPACE ANALYSIS</div>
+      <h1>Camisetas Hombre:<br><span class="gradient-text">Oportunidad para Gef</span></h1>
+      <p class="hero-subtitle">Análisis competitivo vs Zara · Americanino · Tennis · American Eagle</p>
+      <div class="hero-stats">
+        <div class="stat-pill"><span class="stat-number">5</span> Marcas analizadas</div>
+        <div class="stat-pill"><span class="stat-number">2,816</span> SKUs mapeados</div>
+        <div class="stat-pill"><span class="stat-number">4</span> White spaces detectados</div>
+        <div class="stat-pill"><span class="stat-number">3</span> SKUs propuestos</div>
+      </div>
+      <a href="#market" class="cta-btn">Explorar Análisis ↓</a>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav id="main-nav">
+    <div class="nav-inner">
+      <div class="nav-logo">GEF<span>×</span>WhiteSpace</div>
+      <div class="nav-links">
+        <a href="#market">Mercado</a>
+        <a href="#colors">Colores</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#whitespace">White Space</a>
+        <a href="#collection">Colección</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SECTION 1: MARKET OVERVIEW -->
+  <section id="market" class="section">
+    <div class="container">
+      <div class="section-label">01 — PANORAMA DE MERCADO</div>
+      <h2>Gef tiene el catálogo más pequeño en camisetas hombre</h2>
+      <p class="section-desc">Con solo <strong>199 SKUs</strong>, Gef opera con un catálogo 5.8x menor que Zara y 3.2x menor que Tennis. Esto representa una oportunidad de crecimiento estratégico enfocado.</p>
+      <div class="chart-container">
+        <canvas id="chartSkuCount"></canvas>
+      </div>
+      <div class="insight-cards">
+        <div class="insight-card">
+          <div class="insight-icon">📊</div>
+          <h4>Share de Catálogo</h4>
+          <p>Las camisetas hombre representan <strong>4.84%</strong> del catálogo total de Gef, pero en Americanino llegan al <strong>15.51%</strong> — la categoría más importante para ese competidor.</p>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">🎯</div>
+          <h4>Oportunidad de Foco</h4>
+          <p>Un catálogo pequeño bien enfocado puede competir mejor que uno masivo. La clave está en <strong>diferenciación por atributos</strong>, no por volumen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: COLOR ANALYSIS -->
+  <section id="colors" class="section section-dark">
+    <div class="container">
+      <div class="section-label">02 — ANÁLISIS DE COLOR</div>
+      <h2>Todos compiten en la misma paleta</h2>
+      <p class="section-desc">Blanco, Azul, Negro y Beige dominan en TODAS las marcas. Los tonos tierra cálidos (Naranja, Terracota, Mostaza) están <strong>masivamente sub-representados</strong>.</p>
+      
+      <div class="brand-selector" id="brandSelector">
+        <button class="brand-btn active" data-brand="Gef">Gef</button>
+        <button class="brand-btn" data-brand="Zara">Zara</button>
+        <button class="brand-btn" data-brand="Americanino">Americanino</button>
+        <button class="brand-btn" data-brand="Tennis">Tennis</button>
+        <button class="brand-btn" data-brand="AmericanEagle">American Eagle</button>
+      </div>
+      
+      <div class="chart-container">
+        <canvas id="chartColors"></canvas>
+      </div>
+
+      <h3 class="subsection-title">Distribución por Tono</h3>
+      <p class="section-desc">Tennis y Zara dominan los tonos claros. Gef tiene la distribución más balanceada pero le falta volumen.</p>
+      <div class="chart-container chart-half">
+        <canvas id="chartTones"></canvas>
+      </div>
+
+      <div class="color-gap-grid">
+        <div class="color-gap-card">
+          <div class="color-swatch" style="background: linear-gradient(135deg, #C2703E, #E88D56);"></div>
+          <h4>Naranja / Terracota</h4>
+          <p>Máximo 12 SKUs (Tennis). Gef tiene solo 7. Territorio virgen para identidad de marca.</p>
+        </div>
+        <div class="color-gap-card">
+          <div class="color-swatch" style="background: linear-gradient(135deg, #DAA520, #F4C542);"></div>
+          <h4>Amarillo / Mostaza</h4>
+          <p>Máximo 20 SKUs (Zara). Color de tendencia 2024-25 que ninguna marca local ha capitalizado.</p>
+        </div>
+        <div class="color-gap-card">
+          <div class="color-swatch" style="background: linear-gradient(135deg, #6A0572, #9B59B6);"></div>
+          <h4>Morado</h4>
+          <p>Prácticamente inexistente: 0-3 SKUs por marca. Color de alta diferenciación para drops limitados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: PRICING -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section-label">03 — ARQUITECTURA DE PRECIO</div>
+      <h2>Gef es el punto de entrada del mercado</h2>
+      <p class="section-desc">Con un precio mediano de <strong>$79,990 COP</strong>, Gef es significativamente más accesible que cualquier competidor. Hay espacio para crear una línea "premium accesible" entre $80K-$100K.</p>
+      
+      <div class="chart-container">
+        <canvas id="chartPricing"></canvas>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card" id="priceGef">
+          <div class="price-brand">Gef</div>
+          <div class="price-value">$79,990</div>
+          <div class="price-label">Precio mediano</div>
+          <div class="price-promo">
+            <span class="promo-badge low">37.8%</span> en promo
+          </div>
+          <div class="price-bar" style="--bar-width: 23%;"></div>
+        </div>
+        <div class="price-card">
+          <div class="price-brand">Tennis</div>
+          <div class="price-value">$139,900</div>
+          <div class="price-label">Precio mediano</div>
+          <div class="price-promo">
+            <span class="promo-badge high">82.4%</span> en promo
+          </div>
+          <div class="price-bar" style="--bar-width: 40%;"></div>
+        </div>
+        <div class="price-card">
+          <div class="price-brand">Zara</div>
+          <div class="price-value">$179,900</div>
+          <div class="price-label">Precio mediano</div>
+          <div class="price-promo">
+            <span class="promo-badge low">11.5%</span> en promo
+          </div>
+          <div class="price-bar" style="--bar-width: 52%;"></div>
+        </div>
+        <div class="price-card">
+          <div class="price-brand">American Eagle</div>
+          <div class="price-value">$229,900</div>
+          <div class="price-label">Precio mediano</div>
+          <div class="price-promo">
+            <span class="promo-badge high">83.2%</span> en promo
+          </div>
+          <div class="price-bar" style="--bar-width: 66%;"></div>
+        </div>
+      </div>
+
+      <div class="insight-card insight-card-wide">
+        <div class="insight-icon">💡</div>
+        <h4>Zona de Oportunidad: $80K – $100K</h4>
+        <p>Gef puede crear una línea premium dentro de su arquitectura de precio actual sin competir directamente con Tennis ($140K) ni Zara ($180K). Esta franja permite <strong>mejorar materiales y funcionalidad</strong> manteniendo accesibilidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: DNA & USE -->
+  <section id="dna" class="section section-dark">
+    <div class="container">
+      <div class="section-label">04 — ADN DE MARCA & USO</div>
+      <h2>Gef es la ÚNICA marca con ADN deportivo-funcional</h2>
+      <p class="section-desc">Mientras todos los competidores son 95%+ "Exterior puro", Gef distribuye sus camisetas hombre entre Exterior (47%), Deportivo (29%) e Interior (24%). Esto es un <strong>superpoder no explotado</strong>.</p>
+      
+      <div class="chart-container">
+        <canvas id="chartUse"></canvas>
+      </div>
+
+      <div class="dna-comparison">
+        <div class="dna-card">
+          <h4>🧫 Gef dice:</h4>
+          <div class="dna-tags">
+            <span class="tag tag-tech">antibacterial</span>
+            <span class="tag tag-tech">control humedad</span>
+            <span class="tag tag-tech">secado rápido</span>
+            <span class="tag tag-material">algodón</span>
+            <span class="tag tag-fit">oversize</span>
+            <span class="tag tag-sport">deportivo</span>
+          </div>
+        </div>
+        <div class="dna-card">
+          <h4>👔 Zara dice:</h4>
+          <div class="dna-tags">
+            <span class="tag tag-premium">100% lino</span>
+            <span class="tag tag-premium">supima</span>
+            <span class="tag tag-premium">mercerizado</span>
+            <span class="tag tag-texture">textura</span>
+            <span class="tag tag-texture">acabado irregular</span>
+          </div>
+        </div>
+        <div class="dna-card">
+          <h4>🦅 AE dice:</h4>
+          <div class="dna-tags">
+            <span class="tag tag-comfort">super soft</span>
+            <span class="tag tag-graphic">gráfica</span>
+            <span class="tag tag-graphic">tie-dye</span>
+            <span class="tag tag-comfort">thermal</span>
+            <span class="tag tag-fit">boxy</span>
+            <span class="tag tag-graphic">licensed</span>
+          </div>
+        </div>
+        <div class="dna-card">
+          <h4>👕 Americanino dice:</h4>
+          <div class="dna-tags">
+            <span class="tag tag-basic">slim fit</span>
+            <span class="tag tag-basic">boxy fit</span>
+            <span class="tag tag-basic">clásica</span>
+            <span class="tag tag-basic">manga corta</span>
+          </div>
+        </div>
+        <div class="dna-card">
+          <h4>🎾 Tennis dice:</h4>
+          <div class="dna-tags">
+            <span class="tag tag-basic">regular fit</span>
+            <span class="tag tag-basic">cuello redondo</span>
+            <span class="tag tag-material">100% algodón</span>
+            <span class="tag tag-basic">básica</span>
+            <span class="tag tag-comfort">tacto suave</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: WHITE SPACE -->
+  <section id="whitespace" class="section section-accent">
+    <div class="container">
+      <div class="section-label">05 — WHITE SPACE IDENTIFICADO</div>
+      <h2 class="whitespace-title">TERRA TECH</h2>
+      <p class="whitespace-subtitle">Tecnología que se siente, estilo que se ve</p>
+      <p class="section-desc">Colección que fusiona el ADN deportivo-funcional de Gef con una estética de tonos tierra premium y acabados texturizados. Cubre el espacio vacío entre la camiseta deportiva técnica y la camiseta casual premium.</p>
+
+      <div class="gap-grid">
+        <div class="gap-card">
+          <div class="gap-icon">🧬</div>
+          <h3>Material Innovation @ Precio Accesible</h3>
+          <p>Zara ofrece lino, supima y mercerizado a $179K+. <strong>NADIE ofrece innovación en materiales en el rango de $70K-$100K.</strong></p>
+          <div class="gap-meter">
+            <div class="gap-fill" style="--fill: 92%;"></div>
+            <span>92% vacío</span>
+          </div>
+        </div>
+        <div class="gap-card">
+          <div class="gap-icon">⚡</div>
+          <h3>Urban Performance Crossover</h3>
+          <p>Gef tiene 38% de su catálogo en Deportivo/Interior (ÚNICO). El gap está en <strong>camisetas que parezcan fashion pero tengan propiedades técnicas.</strong></p>
+          <div class="gap-meter">
+            <div class="gap-fill" style="--fill: 88%;"></div>
+            <span>88% vacío</span>
+          </div>
+        </div>
+        <div class="gap-card">
+          <div class="gap-icon">🎨</div>
+          <h3>Paleta Tierra Cálida</h3>
+          <p>Todas las marcas sub-sirven tonos cálidos: Naranja, Terracota, Amarillo mostaza. <strong>Ninguna marca 'owns' esta paleta.</strong></p>
+          <div class="gap-meter">
+            <div class="gap-fill" style="--fill: 95%;"></div>
+            <span>95% vacío</span>
+          </div>
+        </div>
+        <div class="gap-card">
+          <div class="gap-icon">✋</div>
+          <h3>Texturas Accesibles</h3>
+          <p>Zara insinúa 'textura' y 'acabado irregular' a precio premium. <strong>No existe camiseta texturizada sub-$100K para hombre.</strong></p>
+          <div class="gap-meter">
+            <div class="gap-fill" style="--fill: 85%;"></div>
+            <span>85% vacío</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="strategy-block">
+        <h3>🎯 Estrategia de Marketing</h3>
+        <div class="strategy-grid">
+          <div class="strategy-item">
+            <h4>Target</h4>
+            <p>Hombre 22-35, urbano, activo, que busca versatilidad entre oficina casual, salida con amigos y actividad ligera sin cambiar de camiseta.</p>
+          </div>
+          <div class="strategy-item">
+            <h4>Precio</h4>
+            <p><strong>$69,990 – $99,990 COP</strong> — Por encima del p50 de Gef para posicionar como línea premium, pero 30-55% por debajo de Zara y AE.</p>
+          </div>
+          <div class="strategy-item">
+            <h4>Storytelling</h4>
+            <p>Cada SKU cuenta la historia de su material. Videos de secado rápido, protección UV, y transformación con cada lavada.</p>
+          </div>
+          <div class="strategy-item">
+            <h4>Canales</h4>
+            <p>E-commerce con storytelling de materiales + Tienda física con zona de toque de texturas + Instagram Reels de versatilidad día-noche.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: COLLECTION -->
+  <section id="collection" class="section">
+    <div class="container">
+      <div class="section-label">06 — COLECCIÓN TERRA TECH</div>
+      <h2>3 SKUs. 6 Colores. 1 Concepto.</h2>
+      <p class="section-desc">Cada pieza está diseñada para cubrir un white space específico del mercado, con materiales y funcionalidades que no existen en la competencia a este precio.</p>
+
+      <div class="collection-grid" id="collectionGrid">
+        <!-- Generated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: SUMMARY -->
+  <section id="summary" class="section section-dark">
+    <div class="container">
+      <div class="section-label">07 — RESUMEN EJECUTIVO</div>
+      <h2>El Movimiento Estratégico</h2>
+      <div class="summary-flow">
+        <div class="flow-step">
+          <div class="flow-number">1</div>
+          <h4>Gef tiene el ADN</h4>
+          <p>Antibacterial, secado rápido, control de humedad — tecnologías que NINGÚN competidor ofrece en camisetas fashion.</p>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-number">2</div>
+          <h4>El mercado tiene el gap</h4>
+          <p>Materiales premium solo existen a $180K+. Tonos tierra cálidos están vacíos. La textura no existe sub-$100K.</p>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-number">3</div>
+          <h4>TERRA TECH lo conecta</h4>
+          <p>3 SKUs que combinan tech + estética + precio accesible. Una colección de prueba para validar el white space.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>White Space Analysis — Generado con datos reales de mercado colombiano</p>
+      <p class="footer-small">FashionAI Agent · Análisis de 2,816 SKUs de camisetas hombre</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+{
+  "market_overview": {
+    "men_tshirt_skus": {
+      "Zara": 1148,
+      "Tennis": 634,
+      "AmericanEagle": 420,
+      "Americanino": 415,
+      "Gef": 199
+    },
+    "catalog_share_men_tshirts": {
+      "Zara": 1.79,
+      "Tennis": 8.07,
+      "AmericanEagle": 13.47,
+      "Americanino": 15.51,
+      "Gef": 4.84
+    }
+  },
+  "color_distribution": {
+    "AmericanEagle": [
+      {"color": "Azul", "skus": 74},
+      {"color": "Beige", "skus": 57},
+      {"color": "Blanco", "skus": 49},
+      {"color": "Gris", "skus": 48},
+      {"color": "Verde", "skus": 38},
+      {"color": "Negro", "skus": 28},
+      {"color": "Granate", "skus": 25},
+      {"color": "Rosado", "skus": 18},
+      {"color": "Rojo", "skus": 8},
+      {"color": "Amarillo", "skus": 6},
+      {"color": "Marrón", "skus": 5},
+      {"color": "Naranja", "skus": 2},
+      {"color": "Morado", "skus": 1}
+    ],
+    "Americanino": [
+      {"color": "Blanco", "skus": 76},
+      {"color": "Verde", "skus": 60},
+      {"color": "Azul", "skus": 56},
+      {"color": "Beige", "skus": 38},
+      {"color": "Negro", "skus": 30},
+      {"color": "Marrón", "skus": 25},
+      {"color": "Granate", "skus": 19},
+      {"color": "Gris", "skus": 11},
+      {"color": "Rojo", "skus": 11},
+      {"color": "Amarillo", "skus": 8},
+      {"color": "Naranja", "skus": 4},
+      {"color": "Rosado", "skus": 3},
+      {"color": "Morado", "skus": 1}
+    ],
+    "Gef": [
+      {"color": "Blanco", "skus": 42},
+      {"color": "Azul", "skus": 36},
+      {"color": "Verde", "skus": 35},
+      {"color": "Negro", "skus": 35},
+      {"color": "Beige", "skus": 26},
+      {"color": "Gris", "skus": 18},
+      {"color": "Rosado", "skus": 11},
+      {"color": "Marrón", "skus": 8},
+      {"color": "Naranja", "skus": 7},
+      {"color": "Granate", "skus": 5},
+      {"color": "Rojo", "skus": 5},
+      {"color": "Amarillo", "skus": 4}
+    ],
+    "Tennis": [
+      {"color": "Blanco", "skus": 106},
+      {"color": "Beige", "skus": 96},
+      {"color": "Verde", "skus": 79},
+      {"color": "Azul", "skus": 70},
+      {"color": "Gris", "skus": 57},
+      {"color": "Negro", "skus": 47},
+      {"color": "Rosado", "skus": 33},
+      {"color": "Marrón", "skus": 22},
+      {"color": "Amarillo", "skus": 14},
+      {"color": "Naranja", "skus": 12},
+      {"color": "Rojo", "skus": 11},
+      {"color": "Granate", "skus": 3},
+      {"color": "Morado", "skus": 2}
+    ],
+    "Zara": [
+      {"color": "Blanco", "skus": 231},
+      {"color": "Beige", "skus": 196},
+      {"color": "Negro", "skus": 165},
+      {"color": "Gris", "skus": 137},
+      {"color": "Verde", "skus": 92},
+      {"color": "Azul", "skus": 83},
+      {"color": "Marrón", "skus": 51},
+      {"color": "Rosado", "skus": 34},
+      {"color": "Rojo", "skus": 22},
+      {"color": "Amarillo", "skus": 20},
+      {"color": "Naranja", "skus": 13},
+      {"color": "Granate", "skus": 5},
+      {"color": "Morado", "skus": 3}
+    ]
+  },
+  "color_tone_distribution": {
+    "AmericanEagle": {"Claro": 126, "Medio": 147, "Oscuro": 86},
+    "Americanino": {"Claro": 106, "Medio": 154, "Oscuro": 82},
+    "Gef": {"Claro": 85, "Medio": 89, "Oscuro": 58},
+    "Tennis": {"Claro": 255, "Medio": 200, "Oscuro": 97},
+    "Zara": {"Claro": 441, "Medio": 372, "Oscuro": 241}
+  },
+  "use_distribution": {
+    "AmericanEagle": {"Exterior": 419, "Deportivo": 1},
+    "Americanino": {"Exterior": 410, "Deportivo": 5},
+    "Gef": {"Exterior": 123, "Deportivo": 76, "Interior": 63},
+    "Tennis": {"Exterior": 625, "Deportivo": 9},
+    "Zara": {"Exterior": 1082, "Deportivo": 66}
+  },
+  "pricing": {
+    "Gef": {"p25": 49990, "p50": 79990, "p75": 129990, "promo_rate": 37.83, "avg_discount": 14.96},
+    "Tennis": {"p25": 79900, "p50": 139900, "p75": 169900, "promo_rate": 82.37, "avg_discount": 34.39},
+    "Zara": {"p25": 109900, "p50": 179900, "p75": 229000, "promo_rate": 11.54, "avg_discount": 4.85},
+    "AmericanEagle": {"p25": 129900, "p50": 229900, "p75": 279900, "promo_rate": 83.18, "avg_discount": 28.71}
+  },
+  "brand_dna_keywords": {
+    "Gef": ["antibacterial", "control humedad", "secado rápido", "algodón", "oversize", "deportivo", "jersey"],
+    "Zara": ["lino", "supima", "mercerizado", "textura", "acabado irregular", "estructura", "100% lino"],
+    "AmericanEagle": ["super soft", "gráfica", "tie-dye", "thermal", "slub", "lived-in", "boxy", "oversized", "licensed"],
+    "Americanino": ["slim fit", "boxy fit", "relax fit", "clásica", "manga corta"],
+    "Tennis": ["regular fit", "estampado", "cuello redondo", "100% algodón", "básica", "tacto suave"]
+  },
+  "whitespace": {
+    "title": "TERRA TECH by Gef",
+    "subtitle": "Camisetas con Tecnología Funcional + Estética Terrestre",
+    "description": "Colección que fusiona el ADN deportivo-funcional de Gef (antibacterial, secado rápido, control de humedad) con una estética de tonos tierra premium y acabados texturizados, cubriendo el espacio vacío entre la camiseta deportiva técnica y la camiseta casual premium.",
+    "gaps_identified": [
+      {
+        "gap": "Material Innovation @ Accessible Price",
+        "insight": "Zara ofrece lino, supima y mercerizado a $179K+. NADIE ofrece innovación en materiales en el rango de $70K-$100K.",
+        "icon": "🧬"
+      },
+      {
+        "gap": "Urban Performance Crossover",
+        "insight": "Gef tiene 38% de su catálogo en Deportivo/Interior (ÚNICO en el mercado). Los competidores son 95%+ Exterior puro. El gap está en camisetas que parezcan fashion pero tengan propiedades técnicas.",
+        "icon": "⚡"
+      },
+      {
+        "gap": "Paleta de Tonos Tierra Cálidos",
+        "insight": "Todas las marcas sub-sirven tonos cálidos: Naranja, Terracota, Amarillo mostaza. Ninguna marca 'owns' esta paleta en camisetas hombre.",
+        "icon": "🎨"
+      },
+      {
+        "gap": "Texturas Accesibles",
+        "insight": "Zara insinúa 'textura' y 'acabado irregular' a precio premium. No existe camiseta texturizada en el rango $50K-$100K para hombre.",
+        "icon": "✋"
+      }
+    ],
+    "strategy": {
+      "positioning": "Tecnología que se siente, estilo que se ve",
+      "target": "Hombre 22-35, urbano, activo, que busca versatilidad entre oficina casual, salida con amigos y actividad ligera sin cambiar de camiseta",
+      "price_range": "$69,990 - $99,990 COP",
+      "price_rationale": "Por encima del p50 actual de Gef ($79,990) para posicionar como línea premium, pero 30-55% por debajo de Zara y AmericanEagle",
+      "channels": ["E-commerce con storytelling de materiales", "Tienda física con zona de toque de texturas", "Instagram Reels mostrando versatilidad día-noche"],
+      "marketing_pillars": [
+        "Storytelling de materiales: explicar beneficios de cada fibra",
+        "Demostración de funcionalidad: videos de secado rápido, protección UV",
+        "Lifestyle photography en contextos urbanos colombianos",
+        "Colaboración con creadores de contenido de lifestyle masculino"
+      ]
+    },
+    "collection": [
+      {
+        "sku_id": "GEF-TT-001",
+        "name": "Terra Breeze",
+        "full_name": "Camiseta Oversize Algodón Orgánico + Bambú - Terra Breeze",
+        "description": "Camiseta oversize con mezcla de algodón orgánico y fibra de bambú que ofrece suavidad excepcional, propiedades antibacteriales naturales y regulación térmica. Acabado texturizado con efecto slub natural que le da carácter único a cada pieza.",
+        "fit": "Oversize",
+        "sleeve": "Manga corta caída",
+        "neckline": "Cuello redondo reforzado",
+        "material": "60% Algodón Orgánico, 40% Fibra de Bambú",
+        "fabric_type": "Jersey texturizado slub",
+        "weight": "180 g/m²",
+        "technical_features": ["Antibacterial natural", "Termorregulación", "Biodegradable", "Tacto ultra suave"],
+        "colors": [
+          {
+            "name": "Terracota",
+            "hex": "#C2703E",
+            "hex_secondary": null,
+            "tone": "Medio",
+            "pantone": "PANTONE 7522 C"
+          },
+          {
+            "name": "Verde Salvia",
+            "hex": "#9CAF88",
+            "hex_secondary": null,
+            "tone": "Claro",
+            "pantone": "PANTONE 624 C"
+          }
+        ],
+        "price": 89990,
+        "use": "Exterior",
+        "occasions": ["Brunch dominical", "Trabajo remoto", "Cita casual"],
+        "image_concept": "Hombre en terraza con vista a montañas colombianas, luz dorada de atardecer"
+      },
+      {
+        "sku_id": "GEF-TT-002",
+        "name": "Urban Shield",
+        "full_name": "Camiseta Regular Fit Anti-UV Algodón Mineral - Urban Shield",
+        "description": "Camiseta regular fit con tecnología de protección UV integrada en la fibra mediante tratamiento mineral. Jersey de algodón peinado de alta calidad con acabado mercerizado que otorga un brillo sutil y elegante, ideal para el hombre que transita entre la oficina y la calle.",
+        "fit": "Regular Fit",
+        "sleeve": "Manga corta clásica",
+        "neckline": "Cuello henley (3 botones)",
+        "material": "100% Algodón Peinado con acabado mineral UPF 30+",
+        "fabric_type": "Jersey mercerizado compacto",
+        "weight": "165 g/m²",
+        "technical_features": ["Protección UV UPF 30+", "Acabado mercerizado", "Anti-pilling", "Secado rápido"],
+        "colors": [
+          {
+            "name": "Arena Desierto",
+            "hex": "#C4A97D",
+            "hex_secondary": null,
+            "tone": "Medio",
+            "pantone": "PANTONE 466 C"
+          },
+          {
+            "name": "Gris Volcánico",
+            "hex": "#4A4A4A",
+            "hex_secondary": null,
+            "tone": "Oscuro",
+            "pantone": "PANTONE 446 C"
+          }
+        ],
+        "price": 99990,
+        "use": "Exterior / Deportivo Crossover",
+        "occasions": ["Oficina smart casual", "After office", "Caminata urbana"],
+        "image_concept": "Hombre caminando por calles de El Poblado, Medellín, arquitectura moderna de fondo"
+      },
+      {
+        "sku_id": "GEF-TT-003",
+        "name": "Flow State",
+        "full_name": "Camiseta Boxy Fit Lino-Algodón Texturizado - Flow State",
+        "description": "Camiseta boxy fit en mezcla de lino y algodón que logra la textura irregular premium que antes solo se encontraba en marcas de lujo, a un precio accesible. El lino aporta frescura y un drape natural que mejora con cada lavada, mientras el algodón da estructura y suavidad.",
+        "fit": "Boxy Fit (corte cuadrado relajado)",
+        "sleeve": "Manga corta con doblez cosido",
+        "neckline": "Cuello redondo con acabado raw edge",
+        "material": "55% Algodón Ring-Spun, 45% Lino Europeo",
+        "fabric_type": "Jersey irregular con textura natural",
+        "weight": "155 g/m²",
+        "technical_features": ["Mejora con cada lavada", "Ultra transpirable", "Textura premium natural", "Drape estructurado"],
+        "colors": [
+          {
+            "name": "Crudo Natural",
+            "hex": "#F0E6D3",
+            "hex_secondary": null,
+            "tone": "Claro",
+            "pantone": "PANTONE 7527 C"
+          },
+          {
+            "name": "Índigo Medio",
+            "hex": "#3D5A80",
+            "hex_secondary": null,
+            "tone": "Medio",
+            "pantone": "PANTONE 7692 C"
+          }
+        ],
+        "price": 79990,
+        "use": "Exterior",
+        "occasions": ["Vacaciones", "Festival de música", "Fin de semana relajado"],
+        "image_concept": "Hombre en mercado artesanal, textiles y colores vibrantes de fondo, brisa visible en la tela"
+      }
+    ]
+  }
+}
